@@ -1,0 +1,30 @@
+123  python testing.py
+  124  ls
+  125  ls -l
+  126  rm testing.py
+  127  ls
+  128  git init
+  129  ls -a
+  130  git status
+  131  ls
+  132  C:\Users\20rav\AppData\Local\Programs\Python\Python313\python.exe "c:/AWS/github practice/testing.py"
+  133  git status
+  134  git add testing.py
+  135  git status
+  136  git rm --cached testing.py
+  137  ls
+  138  git status
+  139  git add .
+  140  git status
+  141  git commit -m added testing file
+  142  git commit -m "added files"
+  143  git status
+  144  rm testing.py
+  145  ls
+  146  git status
+  147  git restore testing.py
+  148  git status
+  149  ls
+  150  git history
+  151  git history
+  152  history
