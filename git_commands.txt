@@ -1,4 +1,4 @@
-123  python testing.py
+  python testing.py
   124  ls
   125  ls -l
   126  rm testing.py
@@ -28,3 +28,13 @@
   150  git history
   151  git history
   152  history
+  ravi-github-001
+   161  git branch -M main
+  162  git status
+  163  git push origin master
+  164  git push origin main
+  165  git remote set-url origin https://github.com/rm4314417-create/ravi-github-001.git
+  166  git remote set-url origin https://github.com/rm4314417-create/ravi-github-001.git
+  167  git remote -v
+  168  git push origin main
+  169  history
